@@ -1,0 +1,35 @@
+/*
+	Restaurant Styles
+*/
+
+body {
+        font-family: 'Quicksand', sans-serif;
+        font-size: 20px;
+        background-color: bisque;
+        color: coral;
+}
+
+h1 {
+        font-size: 40px;
+}
+
+h2 {
+	font-size: 25px;
+}
+
+select {
+        font-family: 'Quicksand', sans-serif;
+        background-color: LightSalmon;
+}
+
+table,
+th,
+td {
+	vertical-align: top;
+}
+
+input[type=submit] {
+	background-color: LightSalmon;
+	
+	-webkit-transition-duration:0.4s;
+}
